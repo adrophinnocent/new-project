@@ -1,0 +1,25 @@
+# IDE / OS
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Dependencies and build output
+node_modules/
+.next/
+out/
+vendor/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+u233873521_twinasafaris.sql
+
+# Logs and test cache
+*.log
+.phpunit.result.cache
+.phpunit.cache/

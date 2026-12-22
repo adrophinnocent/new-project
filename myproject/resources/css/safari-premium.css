@@ -1,0 +1,119 @@
+/* ═══════════════════════════════════════════════════════════
+   SAFARI STANDARD — Classic Green Design System
+   ═══════════════════════════════════════════════════════════ */
+
+/* ── Google Fonts ──────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&display=swap');
+
+/* ── Design Tokens ─────────────────────────────────────── */
+:root {
+    /* Greens */
+    --clr-primary:    #1a9b50;
+    --clr-primary-d:  #147a3e;
+    --clr-primary-l:  #edfaf3;
+    --clr-gold:       #2ecc71; /* Using a vibrant green as accent instead of gold */
+
+    /* Type */
+    --font-display:  'Outfit', sans-serif;
+    --font-body:     'Outfit', sans-serif;
+    --font-serif:    'Cormorant Garamond', serif;
+
+    /* Spacing */
+    --lead-body:     1.6;
+    --lead-heading:  1.1;
+    --ls-tight:      -0.01em;
+    --ls-wide:       0.02em;
+}
+
+/* ── Base Reset & Body ──────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: var(--lead-body);
+    color: #0a1f10;
+    background-color: #f4fdf7;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   HEADINGS
+   ═══════════════════════════════════════════════════════════ */
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    line-height: var(--lead-heading);
+    color: #052010;
+    font-weight: 700;
+}
+
+h1, .h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); letter-spacing: -0.02em; }
+h2, .h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); }
+h3, .h3 { font-size: 1.5rem; }
+
+/* ═══════════════════════════════════════════════════════════
+   BUTTONS
+   ═══════════════════════════════════════════════════════════ */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 30px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all .2s;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn-primary, .btn-gold {
+    background: var(--clr-primary);
+    color: #ffffff;
+}
+.btn-primary:hover, .btn-gold:hover {
+    background: var(--clr-primary-d);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(26, 155, 80, 0.3);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--clr-primary);
+    border: 2px solid var(--clr-primary);
+}
+.btn-outline:hover {
+    background: var(--clr-primary);
+    color: #fff;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   CARDS & UTILS
+   ═══════════════════════════════════════════════════════════ */
+
+.card-premium {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(10, 60, 30, 0.08);
+    border: 1px solid rgba(26, 155, 80, 0.1);
+}
+
+.section-header .divider {
+    width: 60px; height: 4px;
+    background: var(--clr-primary);
+    margin: 16px auto 0;
+    border-radius: 2px;
+}
+
+/* Reverting colors that were hardcoded to black/gold in views */
+.bg-safari-dark { background-color: #052010 !important; }
+.text-gold-400 { color: #5dd98a !important; } /* Light green instead of gold */
+.bg-gold-500 { background-color: #1a9b50 !important; }
+.border-gold-500\/10 { border-color: rgba(26, 155, 80, 0.1) !important; }
+.border-gold-500\/20 { border-color: rgba(26, 155, 80, 0.2) !important; }
